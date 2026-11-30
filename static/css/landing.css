@@ -1,0 +1,202 @@
+/* ------------------------------------------------------------------ */
+/* Landing page — hero section only                                    */
+/* Loaded after style.css; overrides the base .hero layout.            */
+/* ------------------------------------------------------------------ */
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0;
+    max-width: 1100px;
+    padding: 5rem 2rem 4.5rem;
+    margin: 0 auto;
+    background: #ffffff;
+}
+
+/* Badge ------------------------------------------------------------ */
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: #e8f5ef;
+    border: 1px solid #c9e8da;
+    color: #1f6b4d;
+    font-size: 1.15rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+    padding: 0.55rem 1.5rem;
+    border-radius: 999px;
+    margin-bottom: 3rem;
+}
+
+.hero-badge-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #4a9b7a;
+}
+
+/* Headline --------------------------------------------------------- */
+
+.hero-title {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+    color: #111111;
+    margin-bottom: 2rem;
+}
+
+.hero-title-accent {
+    display: block;
+    color: #4a9b7a;
+}
+
+.hero-subtitle {
+    font-size: clamp(1.1rem, 2.2vw, 1.7rem);
+    line-height: 1.6;
+    color: #666666;
+    max-width: 720px;
+    margin: 0 auto 3.25rem;
+}
+
+/* Buttons ---------------------------------------------------------- */
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.25rem;
+    margin-bottom: 4.5rem;
+}
+
+.hero-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #111111;
+    color: #ffffff;
+    font-family: var(--font-body);
+    font-size: 1.4rem;
+    font-weight: 500;
+    padding: 1.05rem 2.5rem;
+    border-radius: 14px;
+    transition: background 0.2s;
+}
+
+.hero-btn:hover { background: #2d2d2d; }
+
+/* Dashboard preview ------------------------------------------------ */
+
+.hero-dash {
+    width: 100%;
+    max-width: 1000px;
+    background: #f7f6f3;
+    border: 1px solid #e4e1da;
+    border-radius: 28px;
+    padding: 1.6rem 1.75rem 1.75rem;
+    text-align: left;
+}
+
+.hero-dash-dots {
+    display: flex;
+    gap: 0.6rem;
+    margin-bottom: 1.4rem;
+    padding-left: 0.15rem;
+}
+
+.hero-dash-dots span {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+}
+
+.dot-red { background: #e39595; }
+.dot-yellow { background: #efc57d; }
+.dot-green { background: #a9dcc8; }
+
+.hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+    margin-bottom: 1.25rem;
+}
+
+.hero-stat,
+.hero-cats {
+    background: #ffffff;
+    border: 1px solid #e4e1da;
+    border-radius: 20px;
+}
+
+.hero-stat { padding: 1.5rem 1.6rem 1.3rem; }
+
+.hero-stat-label {
+    font-size: 1.1rem;
+    color: #8f8f8f;
+    margin-bottom: 0.7rem;
+}
+
+.hero-stat-value {
+    font-size: 2rem;
+    font-weight: 500;
+    color: #111111;
+    line-height: 1.2;
+    margin-bottom: 0.35rem;
+}
+
+.hero-stat-note { font-size: 1.1rem; color: #b0b0b0; }
+.hero-stat-note.is-up { color: #d64a45; }
+.hero-stat-note.is-good { color: #3f9a74; }
+
+.hero-cats {
+    padding: 1.4rem 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+}
+
+.hero-cat-row {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    align-items: center;
+    gap: 1.1rem;
+}
+
+.hero-cat-name {
+    font-size: 1.2rem;
+    color: #555555;
+    text-align: right;
+}
+
+.hero-cat-track {
+    height: 14px;
+    background: #efede7;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.hero-cat-fill {
+    height: 100%;
+    border-radius: 999px;
+}
+
+.fill-food { background: #e5a143; }
+.fill-travel { background: #4a86d6; }
+.fill-bills { background: #7e72d0; }
+
+/* Responsive ------------------------------------------------------- */
+
+@media (max-width: 700px) {
+    .hero { padding: 3rem 1rem 3rem; }
+    .hero-badge { font-size: 0.95rem; margin-bottom: 2rem; }
+    .hero-btn { font-size: 1.1rem; padding: 0.9rem 1.6rem; }
+    .hero-stats { grid-template-columns: 1fr; }
+    .hero-stat-label, .hero-stat-note, .hero-cat-name { font-size: 1rem; }
+    .hero-cat-row { grid-template-columns: 64px 1fr; }
+}
